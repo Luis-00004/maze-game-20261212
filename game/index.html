@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neon Circuit — a polarity-routing maze game</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    min-height: 100%;
+    background: #050e1c;
+    color: #eaf6ff;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px;
+  }
+  canvas {
+    width: min(1280px, 100%);
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border-radius: 14px;
+    box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(34, 230, 255, 0.18);
+    touch-action: manipulation;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  p.hint {
+    margin: 0;
+    font-size: 13px;
+    color: #8fb3c7;
+    text-align: center;
+  }
+  p.hint b { color: #eaf6ff; font-weight: 650; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Neon Circuit maze game"></canvas>
+<p class="hint"><b>WASD / arrows</b> route the pulse &nbsp;·&nbsp; <b>SPACE</b> flip polarity &nbsp;·&nbsp; collect <b>3 charge cells</b>, then reach the exit core</p>
+<script src="./src/maze.js"></script>
+<script src="./src/main.js"></script>
+</body>
+</html>
